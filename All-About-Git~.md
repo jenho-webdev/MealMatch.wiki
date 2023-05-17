@@ -2,7 +2,7 @@
 
 ## Table of contents
 - [Git Pull vs Git Pull Origin Main under a sub-branch](#git-pull-vs-git-pull-origin-main-under-a-sub-branch)
--
+- [link multiple scripts files](#How-to-"link"-multiple-script-files-to-a-page)
 -
 -
 -
