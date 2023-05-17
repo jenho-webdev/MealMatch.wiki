@@ -28,7 +28,7 @@ Irrespective of the branch you're currently on, it fetches the latest changes fr
 If you're on a sub-branch, using git pull origin main will bring the changes from the main branch into your sub-branch. It essentially performs a merge operation.
 In summary, git pull fetches and merges changes from the remote branch associated with your current branch, while git pull origin main fetches and merges changes from the main branch into your current branch, regardless of whether it's a sub-branch or the main branch itself.
 
-
+!source: Chat.GPT 
 
 
 
