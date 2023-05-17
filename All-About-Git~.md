@@ -30,6 +30,27 @@ In summary, git pull fetches and merges changes from the remote branch associate
 
 !source: Chat.GPT 
 
+## How to "link" multiple script files to a page
+In JavaScript, you can link script files to each other using the following steps:
 
+1. **Ensure both scripts are in the same directory:** Make sure that both script files are located in the same directory within your repository.
+
+2. **Add a script tag to the HTML file:** If you're working with JavaScript in a browser environment, open the HTML file where you want to use the functions from another script. Add a `<script>` tag to the HTML file's `<head>` or `<body>` section. Specify the `src` attribute of the `<script>` tag with the relative path to the script file you want to import. For example:
+
+   ```html
+   <script src="path/to/other_script.js"></script>
+   ```
+
+   Replace `"path/to/other_script.js"` with the relative path to the script file you want to import.
+
+3. **Access the functions from the imported script:** Once the script is linked, you can access the functions defined in the imported script. You can call the functions directly in the JavaScript code of the current script file. For example:
+
+   ```javascript
+   const result = functionFromOtherScript();
+   ```
+
+   Replace `functionFromOtherScript` with the actual name of the function you want to use from the imported script.
+
+Ensure that the file paths specified in the `<script>` tag are accurate, considering the directory structure of your repository. This method works for linking JavaScript files within the same repository in a web browser environment.
 
 
