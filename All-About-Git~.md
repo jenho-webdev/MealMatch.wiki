@@ -1,4 +1,5 @@
 ### All the Git stuff~
+Welcome to our Issue Resolution Knowledge Base! This comprehensive resource serves as a centralized repository to document the issues we encounter and the corresponding solutions for various scenarios. With this knowledge base, we aim to streamline issue resolution, promote knowledge sharing, and empower our team to overcome challenges effectively. Explore the wealth of information contained within this knowledge base to find step-by-step guides, troubleshooting techniques, and best practices for resolving common issues. Together, we can build a stronger and more efficient problem-solving culture within our team. Let's dive in and leverage our collective expertise to conquer any obstacles we encounter!
 
 ## Table of contents
 - [Git Pull vs Git Pull Origin Main under a sub-branch](#git-pull-vs-git-pull-origin-main-under-a-sub-branch)
