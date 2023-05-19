@@ -17,12 +17,13 @@ Welcome to our Issue Resolution Knowledge Base! This comprehensive resource serv
 
 When working with Git, the commands git pull and git pull origin main have slightly different behaviors, especially when you're on a sub-branch. Let's examine their differences:
 
-git pull:
+## git pull:
 
 When you're on a sub-branch (i.e., not on the main branch), git pull integrates changes from the remote branch associated with your current branch.
 It combines two operations: git fetch, which retrieves the latest changes from the remote repository, and git merge, which merges those changes into your current branch.
 If you're on a sub-branch, git pull will fetch changes from the remote branch associated with your current branch and automatically attempt to merge them into your sub-branch.
-git pull origin main:
+
+## git pull origin main:
 
 This command explicitly specifies the branch from which to pull changes, in this case, the main branch.
 Irrespective of the branch you're currently on, it fetches the latest changes from the main branch of the remote repository and attempts to merge them into your current branch.
@@ -31,7 +32,8 @@ In summary, git pull fetches and merges changes from the remote branch associate
 
 !source: Chat.GPT 
 
-## How to "link" multiple script files to a page
+## How to "link" multiple script files to a HTMl page
+
 In JavaScript, you can link script files to each other using the following steps:
 
 1. **Ensure both scripts are in the same directory:** Make sure that both script files are located in the same directory within your repository.
